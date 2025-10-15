@@ -1,0 +1,30 @@
+[
+  {
+    "mobile": "9876543210",
+    "full_name": "Rohan Sharma",
+    "dob": "1990-05-15",
+    "age": 35,
+    "employment_status": "Salaried",
+    "employer_name": "Tech Solutions Inc.",
+    "monthly_salary": 95000,
+    "annual_turnover": null,
+    "credit_score": 780,
+    "existing_emis": 15000,
+    "consent_given": true,
+    "language": "English"
+  },
+  {
+    "mobile": "8765432109",
+    "full_name": "Priya Patel",
+    "dob": "1988-11-22",
+    "age": 36,
+    "employment_status": "Self-Employed",
+    "employer_name": null,
+    "monthly_salary": null,
+    "annual_turnover": 2500000,
+    "credit_score": 740,
+    "existing_emis": 25000,
+    "consent_given": true,
+    "language": "Gujarati"
+  }
+]

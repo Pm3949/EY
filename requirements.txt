@@ -1,0 +1,10 @@
+# requirements.txt
+langchain
+# MODIFIED: Replaced openai with google-genai
+langchain-google-genai
+openai
+pydantic
+python-dotenv
+flask
+flask-cors
+requests

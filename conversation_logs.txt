@@ -1,0 +1,430 @@
+[2025-10-06 20:15:39] [session_1759761935858_0.503764486304396] Customer: English
+[2025-10-06 20:15:39] [session_1759761935858_0.503764486304396] Agent: Great! I'll communicate in English.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-06 20:15:44] [session_1759761935858_0.503764486304396] Customer: Yes
+[2025-10-06 20:15:44] [session_1759761935858_0.503764486304396] Agent: Thank you for your consent! Please enter your 10-digit mobile number.
+[2025-10-06 20:16:07] [session_1759761935858_0.503764486304396] Customer: 9876543210
+[2025-10-06 20:16:14] [session_1759761935858_0.503764486304396] Agent: Agent stopped due to iteration limit or time limit.
+[2025-10-06 20:16:33] [session_1759761989467_0.9972817957392455] Customer: English
+[2025-10-06 20:16:33] [session_1759761989467_0.9972817957392455] Agent: Great! I'll communicate in English.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-06 20:16:36] [session_1759761989467_0.9972817957392455] Customer: Yes
+[2025-10-06 20:16:36] [session_1759761989467_0.9972817957392455] Agent: Thank you for your consent! Please enter your 10-digit mobile number.
+[2025-10-06 20:16:38] [session_1759761989467_0.9972817957392455] Customer: 9876543210
+[2025-10-06 20:16:46] [session_1759761989467_0.9972817957392455] Agent: Agent stopped due to iteration limit or time limit.
+[2025-10-08 18:43:42] [session_1759929216894_0.6683481577194264] Customer: English
+[2025-10-08 18:43:42] [session_1759929216894_0.6683481577194264] Agent: Great! I'll communicate in English.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-08 18:43:46] [session_1759929216894_0.6683481577194264] Customer: Yes
+[2025-10-08 18:43:46] [session_1759929216894_0.6683481577194264] Agent: Thank you for your consent! Please enter your 10-digit mobile number.
+[2025-10-08 18:44:29] [session_1759929216894_0.6683481577194264] Customer: 9876543210
+[2025-10-08 18:46:15] [session_1759929345637_0.5949707362262067] Customer: English
+[2025-10-08 18:46:15] [session_1759929345637_0.5949707362262067] Agent: Great! I'll communicate in English.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-08 18:46:20] [session_1759929345637_0.5949707362262067] Customer: yes
+[2025-10-08 18:46:20] [session_1759929345637_0.5949707362262067] Agent: Thank you for your consent! Please enter your 10-digit mobile number.
+[2025-10-08 18:46:23] [session_1759929345637_0.5949707362262067] Customer: 9876543210
+[2025-10-08 18:48:56] [session_1759929531190_0.10640816470081116] Customer: English
+[2025-10-08 18:48:56] [session_1759929531190_0.10640816470081116] Agent: Great! I'll communicate in English.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-08 18:51:04] [session_1759929531190_0.10640816470081116] Customer: YEs
+[2025-10-08 18:51:04] [session_1759929531190_0.10640816470081116] Agent: Thank you for your consent! Please enter your 10-digit mobile number.
+[2025-10-08 18:51:09] [session_1759929531190_0.10640816470081116] Customer: 9876543210
+[2025-10-08 18:51:14] [session_1759929531190_0.10640816470081116] Agent: Agent stopped due to iteration limit or time limit.
+[2025-10-08 18:51:22] [session_1759929345637_0.5949707362262067] Agent: Agent stopped due to iteration limit or time limit.
+[2025-10-08 18:54:31] [session_1759929868451_0.9221149677120221] Customer: English
+[2025-10-08 18:54:31] [session_1759929868451_0.9221149677120221] Agent: Great! I'll communicate in English.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-08 18:54:35] [session_1759929868451_0.9221149677120221] Customer: Yes
+[2025-10-08 18:54:35] [session_1759929868451_0.9221149677120221] Agent: Thank you for your consent! Please enter your 10-digit mobile number.
+[2025-10-08 18:54:41] [session_1759929868451_0.9221149677120221] Customer: 9876543210
+[2025-10-08 18:54:47] [session_1759929868451_0.9221149677120221] Agent: Agent stopped due to iteration limit or time limit.
+[2025-10-08 18:55:08] [session_1759929905079_0.1719736504284758] Customer: English
+[2025-10-08 18:55:08] [session_1759929905079_0.1719736504284758] Agent: Great! I'll communicate in English.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-08 18:55:11] [session_1759929905079_0.1719736504284758] Customer: Yes
+[2025-10-08 18:55:11] [session_1759929905079_0.1719736504284758] Agent: Thank you for your consent! Please enter your 10-digit mobile number.
+[2025-10-08 18:55:13] [session_1759929905079_0.1719736504284758] Customer: 9876543210
+[2025-10-08 18:55:18] [session_1759929905079_0.1719736504284758] Agent: Agent stopped due to iteration limit or time limit.
+[2025-10-08 18:58:41] [session_1759930114268_0.4329358407375933] Customer: Englsih
+[2025-10-08 18:58:41] [session_1759930114268_0.4329358407375933] Agent: Which language do you want to communicate in? Options: English / Hindi / Gujarati
+[2025-10-08 18:58:48] [session_1759930114268_0.4329358407375933] Customer: English
+[2025-10-08 18:58:48] [session_1759930114268_0.4329358407375933] Agent: Great! I'll communicate in English.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-08 18:58:50] [session_1759930114268_0.4329358407375933] Customer: Yes
+[2025-10-08 18:58:50] [session_1759930114268_0.4329358407375933] Agent: Thank you for your consent! Please enter your 10-digit mobile number.
+[2025-10-08 18:58:56] [session_1759930114268_0.4329358407375933] Customer: 9876543210
+[2025-10-08 18:59:02] [session_1759930114268_0.4329358407375933] Agent: Agent stopped due to iteration limit or time limit.
+[2025-10-08 19:00:25] [session_1759930222512_0.4352214477160392] Customer: English
+[2025-10-08 19:00:25] [session_1759930222512_0.4352214477160392] Agent: Great! I'll communicate in English.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-08 19:00:27] [session_1759930222512_0.4352214477160392] Customer: Yes
+[2025-10-08 19:00:27] [session_1759930222512_0.4352214477160392] Agent: Thank you for your consent! Please enter your 10-digit mobile number.
+[2025-10-08 19:00:37] [session_1759930222512_0.4352214477160392] Customer: 9876543210
+[2025-10-08 19:00:45] [session_1759930222512_0.4352214477160392] Agent: Agent stopped due to iteration limit or time limit.
+[2025-10-08 19:06:36] [session_1759930590425_0.2837398410886447] Customer: English
+[2025-10-08 19:06:36] [session_1759930590425_0.2837398410886447] Agent: Great! I'll communicate in English.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-08 19:06:38] [session_1759930590425_0.2837398410886447] Customer: Yes
+[2025-10-08 19:06:38] [session_1759930590425_0.2837398410886447] Agent: Thank you for your consent! Please enter your 10-digit mobile number to begin.
+[2025-10-08 19:07:10] [session_1759930627449_0.6396043740300702] Customer: English
+[2025-10-08 19:07:10] [session_1759930627449_0.6396043740300702] Agent: Great! I'll communicate in English.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-08 19:07:16] [session_1759930627449_0.6396043740300702] Customer: Yes
+[2025-10-08 19:07:16] [session_1759930627449_0.6396043740300702] Agent: Thank you for your consent! Please enter your 10-digit mobile number to begin.
+[2025-10-08 19:07:26] [session_1759930627449_0.6396043740300702] Customer: 9876543210
+[2025-10-08 19:08:15] [session_1759930691544_0.031061768773113063] Customer: english
+[2025-10-08 19:08:15] [session_1759930691544_0.031061768773113063] Agent: Great! I'll communicate in English.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-08 19:08:16] [session_1759930691544_0.031061768773113063] Customer: yes
+[2025-10-08 19:08:16] [session_1759930691544_0.031061768773113063] Agent: Thank you for your consent! Please enter your 10-digit mobile number to begin.
+[2025-10-08 19:08:20] [session_1759930691544_0.031061768773113063] Customer: 9876543210
+[2025-10-08 19:08:28] [session_1759930691544_0.031061768773113063] Agent: I had trouble understanding that. Could you please rephrase?
+[2025-10-08 19:08:33] [session_1759930691544_0.031061768773113063] Customer: 9876543210
+[2025-10-08 19:08:39] [session_1759930691544_0.031061768773113063] Agent: I had trouble understanding that. Could you please rephrase?
+[2025-10-08 19:10:27] [session_1759930824919_0.6270108662220061] Customer: english
+[2025-10-08 19:10:27] [session_1759930824919_0.6270108662220061] Agent: Great! I'll communicate in English.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-08 19:10:31] [session_1759930824919_0.6270108662220061] Customer: yes
+[2025-10-08 19:10:31] [session_1759930824919_0.6270108662220061] Agent: Thank you for your consent! Please enter your 10-digit mobile number to begin.
+[2025-10-08 19:10:37] [session_1759930824919_0.6270108662220061] Customer: 9876543210
+[2025-10-08 19:10:44] [session_1759930824919_0.6270108662220061] Agent: I had trouble understanding that. Could you please rephrase?
+[2025-10-08 19:16:06] [session_1759931162021_0.4563768054493651] Customer: english
+[2025-10-08 19:16:06] [session_1759931162021_0.4563768054493651] Agent: Great! I'll communicate in English.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-08 19:16:09] [session_1759931162021_0.4563768054493651] Customer: yes
+[2025-10-08 19:16:09] [session_1759931162021_0.4563768054493651] Agent: Thank you for your consent! Please enter your 10-digit mobile number to begin.
+[2025-10-08 19:16:14] [session_1759931162021_0.4563768054493651] Customer: 9876543210
+[2025-10-08 19:16:23] [session_1759931162021_0.4563768054493651] Agent: Agent stopped due to iteration limit or time limit.
+[2025-10-08 19:17:32] [session_1759931249158_0.1902378773554163] Customer: english
+[2025-10-08 19:17:32] [session_1759931249158_0.1902378773554163] Agent: Great! I'll communicate in English.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-08 19:17:34] [session_1759931249158_0.1902378773554163] Customer: yes
+[2025-10-08 19:17:34] [session_1759931249158_0.1902378773554163] Agent: Thank you for your consent! Please enter your 10-digit mobile number to begin.
+[2025-10-08 19:17:41] [session_1759931249158_0.1902378773554163] Customer: 9876543210
+[2025-10-08 19:17:52] [session_1759931249158_0.1902378773554163] Agent: Agent stopped due to iteration limit or time limit.
+[2025-10-08 19:31:34] [session_1759932090851_0.9670919434974748] Customer: English
+[2025-10-08 19:31:34] [session_1759932090851_0.9670919434974748] Agent: Great! I'll communicate in English.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-08 19:31:35] [session_1759932090851_0.9670919434974748] Customer: Yes
+[2025-10-08 19:31:35] [session_1759932090851_0.9670919434974748] Agent: Thank you for your consent! Please enter your 10-digit mobile number to begin.
+[2025-10-08 19:31:43] [session_1759932090851_0.9670919434974748] Customer: 9876543210
+[2025-10-08 19:32:03] [session_1759932119766_0.7130968820977226] Customer: english
+[2025-10-08 19:32:03] [session_1759932119766_0.7130968820977226] Agent: Great! I'll communicate in English.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-08 19:32:04] [session_1759932119766_0.7130968820977226] Customer: yes
+[2025-10-08 19:32:04] [session_1759932119766_0.7130968820977226] Agent: Thank you for your consent! Please enter your 10-digit mobile number to begin.
+[2025-10-08 19:32:07] [session_1759932119766_0.7130968820977226] Customer: 9876543210
+[2025-10-08 19:32:14] [session_1759932119766_0.7130968820977226] Agent: Invalid Format: Missing 'Action:' after 'Thought:'
+[2025-10-08 19:35:16] [session_1759932309859_0.9639869717901999] Customer: english
+[2025-10-08 19:35:16] [session_1759932309859_0.9639869717901999] Agent: Great! I'll communicate in English.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-08 19:35:18] [session_1759932309859_0.9639869717901999] Customer: yes
+[2025-10-08 19:35:18] [session_1759932309859_0.9639869717901999] Agent: Thank you for your consent! Please enter your 10-digit mobile number to begin.
+[2025-10-08 19:35:38] [session_1759932309859_0.9639869717901999] Customer: 9876543210
+[2025-10-08 19:35:45] [session_1759932309859_0.9639869717901999] Agent: Invalid Format: Missing 'Action:' after 'Thought:'
+[2025-10-08 19:41:12] [session_1759932668725_ifhsi2] Customer: english
+[2025-10-08 19:41:12] [session_1759932668725_ifhsi2] Agent: Great! I'll communicate in English.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-08 19:41:15] [session_1759932668725_ifhsi2] Customer: yes
+[2025-10-08 19:41:15] [session_1759932668725_ifhsi2] Agent: Thank you for your consent! Please enter your 10-digit mobile number to begin.
+[2025-10-08 19:41:22] [session_1759932668725_ifhsi2] Customer: 9876543210
+[2025-10-08 19:41:32] [session_1759932668725_ifhsi2] Agent: Invalid Format: Missing 'Action:' after 'Thought:'
+[2025-10-08 19:45:48] [session_1759932668725_ifhsi2] Customer: english
+[2025-10-08 19:45:48] [session_1759932668725_ifhsi2] Agent: Great! I'll communicate in English.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-08 19:45:50] [session_1759932668725_ifhsi2] Customer: yes
+[2025-10-08 19:45:50] [session_1759932668725_ifhsi2] Agent: Thank you for your consent! Please enter your 10-digit mobile number to begin.
+[2025-10-08 19:45:57] [session_1759932668725_ifhsi2] Customer: 9876543210
+[2025-10-08 19:45:57] [session_1759932668725_ifhsi2] Agent: Welcome back, Rohan Sharma! We have your details on file. Let's proceed to check your loan eligibility.
+[2025-10-08 19:46:18] [session_1759932668725_ifhsi2] Customer: 800000
+[2025-10-08 19:46:29] [session_1759932668725_ifhsi2] Agent: Based on the information provided, Rohan Sharma is likely eligible for a loan. His approximate pre-approved amount could be in the range of ₹8,00,000 to ₹10,00,000. Please note that this is an estimate, and the actual pre-approved amount will depend on the lender's policies and the chosen interest rate and tenure.
+
+What loan amount would you like to apply for?
+[2025-10-08 19:46:46] [session_1759932668725_ifhsi2] Customer: 800000
+[2025-10-08 19:46:59] [session_1759932668725_ifhsi2] Agent: Agent stopped due to iteration limit or time limit.
+[2025-10-08 19:47:17] [session_1759932668725_ifhsi2] Customer: hindi
+[2025-10-08 19:47:17] [session_1759932668725_ifhsi2] Agent: Great! I'll communicate in Hindi.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-08 19:47:19] [session_1759932668725_ifhsi2] Customer: yes
+[2025-10-08 19:47:19] [session_1759932668725_ifhsi2] Agent: Thank you for your consent! Please enter your 10-digit mobile number to begin.
+[2025-10-08 19:47:26] [session_1759932668725_ifhsi2] Customer: 9876543210
+[2025-10-08 19:47:26] [session_1759932668725_ifhsi2] Agent: Welcome back, Rohan Sharma! We have your details on file. Let's proceed to check your loan eligibility.
+[2025-10-08 19:47:40] [session_1759932668725_ifhsi2] Customer: 200000
+[2025-10-08 19:47:52] [session_1759932668725_ifhsi2] Agent: Agent stopped due to iteration limit or time limit.
+[2025-10-08 19:49:51] [session_1759932668725_ifhsi2] Customer: english
+[2025-10-08 19:49:51] [session_1759932668725_ifhsi2] Agent: Great! I'll communicate in English.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-08 19:49:53] [session_1759932668725_ifhsi2] Customer: yes
+[2025-10-08 19:49:53] [session_1759932668725_ifhsi2] Agent: Thank you for your consent! Please enter your 10-digit mobile number to begin.
+[2025-10-08 19:50:00] [session_1759932668725_ifhsi2] Customer: 9876543210
+[2025-10-08 19:50:00] [session_1759932668725_ifhsi2] Agent: Welcome back, Rohan Sharma! We have your details on file. Let's proceed to check your loan eligibility.
+[2025-10-08 19:52:11] [session_1759932668725_ifhsi2] Customer: Please check my eligibility.
+[2025-10-08 19:55:40] [session_1759932668725_ifhsi2] Customer: english
+[2025-10-08 19:55:40] [session_1759932668725_ifhsi2] Agent: Great! I'll communicate in English.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-08 19:55:43] [session_1759932668725_ifhsi2] Customer: yes
+[2025-10-08 19:55:43] [session_1759932668725_ifhsi2] Agent: Thank you for your consent! Please enter your 10-digit mobile number to begin.
+[2025-10-08 19:55:49] [session_1759932668725_ifhsi2] Customer: 9876543210
+[2025-10-08 19:55:49] [session_1759932668725_ifhsi2] Customer: Please check my eligibility.
+[2025-10-08 19:55:49] [session_1759932668725_ifhsi2] Agent: 🎉 Congratulations — you're eligible for a personal loan!
+Pre-approved up to **₹2,778,221**.
+(FOIR: 70%, EMI capacity: ₹51,500)
+
+What loan amount would you like to apply for?
+[2025-10-08 19:55:49] [session_1759932668725_ifhsi2] Agent: 🎉 Congratulations — you're eligible for a personal loan!
+Pre-approved up to **₹2,778,221**.
+(FOIR: 70%, EMI capacity: ₹51,500)
+
+What loan amount would you like to apply for?
+[2025-10-08 20:02:50] [session_1759932668725_ifhsi2] Customer: 3000000
+[2025-10-08 20:02:50] [session_1759932668725_ifhsi2] Agent: I couldn't find a feasible offer with the current details. Try a lower amount.
+[2025-10-08 20:03:05] [session_1759932668725_ifhsi2] Customer: 2500000
+[2025-10-08 20:03:05] [session_1759932668725_ifhsi2] Agent: Here are your loan options:
+
+**Option A** — ₹2,500,000 @ 12.5% • EMI ₹56,245 • PF ₹50,000
+_Standard offer - commit today for better rate_
+
+**Option B** — ₹2,500,000 @ 11.0% • EMI ₹54,356 • PF ₹50,000
+_Recommended - best rate with instant approval_
+
+**Option C** — ₹2,500,000 @ 10.5% • EMI ₹53,735 • PF ₹50,000
+_Best available rate with e-mandate_
+
+Reply with the amount you want or say “accept Option B”.
+[2025-10-08 20:03:40] [session_1759932668725_ifhsi2] Customer: 2500000 at 10%
+[2025-10-08 20:03:40] [session_1759932668725_ifhsi2] Agent: Here are your loan options:
+
+**Option A** — ₹2,500,000 @ 12.5% • EMI ₹56,245 • PF ₹50,000
+_Standard offer - commit today for better rate_
+
+**Option B** — ₹2,500,000 @ 11.0% • EMI ₹54,356 • PF ₹50,000
+_Recommended - best rate with instant approval_
+
+**Option C** — ₹2,500,000 @ 10.5% • EMI ₹53,735 • PF ₹50,000
+_Best available rate with e-mandate_
+
+Reply with the amount you want or say “accept Option B”.
+[2025-10-08 20:03:49] [session_1759932668725_ifhsi2] Customer: option b
+[2025-10-08 20:03:49] [session_1759932668725_ifhsi2] Agent: Here are your loan options:
+
+**Option A** — ₹2,500,000 @ 12.5% • EMI ₹56,245 • PF ₹50,000
+_Standard offer - commit today for better rate_
+
+**Option B** — ₹2,500,000 @ 11.0% • EMI ₹54,356 • PF ₹50,000
+_Recommended - best rate with instant approval_
+
+**Option C** — ₹2,500,000 @ 10.5% • EMI ₹53,735 • PF ₹50,000
+_Best available rate with e-mandate_
+
+✅ Excellent! Preparing your sanction letter...
+[2025-10-08 20:04:56] [session_1759932668725_ifhsi2] Customer: ..
+[2025-10-08 20:04:56] [session_1759932668725_ifhsi2] Agent: 🎉 LOAN APPROVED! Your sanction letter has been sent to your registered mobile number. Thank you for choosing Tata Capital! 🙏
+[2025-10-08 20:05:22] [session_1759932668725_ifhsi2] Customer: english
+[2025-10-08 20:05:22] [session_1759932668725_ifhsi2] Agent: Great! I'll communicate in English.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-08 20:05:23] [session_1759932668725_ifhsi2] Customer: yes
+[2025-10-08 20:05:23] [session_1759932668725_ifhsi2] Agent: Thank you for your consent! Please enter your 10-digit mobile number to begin.
+[2025-10-08 20:05:28] [session_1759932668725_ifhsi2] Customer: 9876543210
+[2025-10-08 20:05:28] [session_1759932668725_ifhsi2] Customer: Please check my eligibility.
+[2025-10-08 20:05:28] [session_1759932668725_ifhsi2] Agent: 🎉 Congratulations — you're eligible for a personal loan!
+Pre-approved up to **₹2,778,221**.
+(FOIR: 70%, EMI capacity: ₹51,500)
+
+What loan amount would you like to apply for?
+[2025-10-08 20:05:28] [session_1759932668725_ifhsi2] Agent: 🎉 Congratulations — you're eligible for a personal loan!
+Pre-approved up to **₹2,778,221**.
+(FOIR: 70%, EMI capacity: ₹51,500)
+
+What loan amount would you like to apply for?
+[2025-10-08 20:07:17] [session_1759932668725_ifhsi2] Customer: 3500000
+[2025-10-08 20:07:17] [session_1759932668725_ifhsi2] Agent: I couldn't find a feasible offer with the current details. Try a lower amount.
+[2025-10-08 20:07:31] [session_1759932668725_ifhsi2] Customer: 2600000
+[2025-10-08 20:07:31] [session_1759932668725_ifhsi2] Agent: Here are your loan options:
+
+**Option A** — ₹2,600,000 @ 12.5% • EMI ₹58,495 • PF ₹52,000
+_Standard offer - commit today for better rate_
+
+**Option B** — ₹2,600,000 @ 11.0% • EMI ₹56,530 • PF ₹52,000
+_Recommended - best rate with instant approval_
+
+**Option C** — ₹2,600,000 @ 10.5% • EMI ₹55,884 • PF ₹52,000
+_Best available rate with e-mandate_
+
+Reply with the amount you want or say “accept Option B”.
+[2025-10-08 20:07:53] [session_1759932668725_ifhsi2] Customer: 2500000 for 2 year
+[2025-10-08 20:07:53] [session_1759932668725_ifhsi2] Agent: Here are your loan options:
+
+**Option A** — ₹2,500,000 @ 12.5% • EMI ₹56,245 • PF ₹50,000
+_Standard offer - commit today for better rate_
+
+**Option B** — ₹2,500,000 @ 11.0% • EMI ₹54,356 • PF ₹50,000
+_Recommended - best rate with instant approval_
+
+**Option C** — ₹2,500,000 @ 10.5% • EMI ₹53,735 • PF ₹50,000
+_Best available rate with e-mandate_
+
+Reply with the amount you want or say “accept Option B”.
+[2025-10-08 20:09:17] [session_1759934343054_lb7rt2] Customer: english
+[2025-10-08 20:09:17] [session_1759934343054_lb7rt2] Agent: Great! I'll communicate in English.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-08 20:09:19] [session_1759934343054_lb7rt2] Customer: yes
+[2025-10-08 20:09:19] [session_1759934343054_lb7rt2] Agent: Thank you for your consent! Please enter your 10-digit mobile number to begin.
+[2025-10-08 20:09:20] [session_1759934343054_lb7rt2] Customer: 9876543210
+[2025-10-08 20:09:20] [session_1759934343054_lb7rt2] Customer: Please check my eligibility.
+[2025-10-08 20:09:20] [session_1759934343054_lb7rt2] Agent: 🎉 Congratulations — you're eligible for a personal loan!
+Pre-approved up to **₹2,778,221**.
+(FOIR: 70%, EMI capacity: ₹51,500)
+
+What loan amount would you like to apply for?
+[2025-10-08 20:09:20] [session_1759934343054_lb7rt2] Agent: 🎉 Congratulations — you're eligible for a personal loan!
+Pre-approved up to **₹2,778,221**.
+(FOIR: 70%, EMI capacity: ₹51,500)
+
+What loan amount would you like to apply for?
+[2025-10-08 20:10:23] [session_1759934420266_ygg8qm] Customer: english
+[2025-10-08 20:10:23] [session_1759934420266_ygg8qm] Agent: Great! I'll communicate in English.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-08 20:10:26] [session_1759934420266_ygg8qm] Customer: yes
+[2025-10-08 20:10:26] [session_1759934420266_ygg8qm] Agent: Thank you for your consent! Please enter your 10-digit mobile number to begin.
+[2025-10-08 20:10:28] [session_1759934420266_ygg8qm] Customer: 9876543210
+[2025-10-08 20:10:28] [session_1759934420266_ygg8qm] Customer: Please check my eligibility.
+[2025-10-08 20:10:28] [session_1759934420266_ygg8qm] Agent: 🎉 Congratulations — you're eligible for a personal loan!
+Pre-approved up to **₹695,564**.
+(FOIR: 70%, EMI capacity: ₹51,500)
+
+What loan amount would you like to apply for?
+[2025-10-08 20:10:28] [session_1759934420266_ygg8qm] Agent: 🎉 Congratulations — you're eligible for a personal loan!
+Pre-approved up to **₹695,564**.
+(FOIR: 70%, EMI capacity: ₹51,500)
+
+What loan amount would you like to apply for?
+[2025-10-08 20:10:52] [session_1759934420266_ygg8qm] Customer: 100000
+[2025-10-08 20:10:52] [session_1759934420266_ygg8qm] Agent: Here are your loan options:
+
+**Option A** — ₹100,000 @ 12.5% • EMI ₹2,250 • PF ₹2,000
+_Standard offer - commit today for better rate_
+
+**Option B** — ₹100,000 @ 11.0% • EMI ₹2,174 • PF ₹2,000
+_Recommended - best rate with instant approval_
+
+**Option C** — ₹100,000 @ 10.5% • EMI ₹2,149 • PF ₹2,000
+_Best available rate with e-mandate_
+
+Reply with the amount you want or say “accept Option B”.
+[2025-10-08 20:11:06] [session_1759934420266_ygg8qm] Customer: 1000000
+[2025-10-08 20:11:06] [session_1759934420266_ygg8qm] Agent: I couldn't find a feasible offer with the current details. Try a lower amount.
+[2025-10-08 20:16:44] [session_1759934420266_ygg8qm] Customer: english
+[2025-10-08 20:16:44] [session_1759934420266_ygg8qm] Agent: Great! I'll communicate in English.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-08 20:16:46] [session_1759934420266_ygg8qm] Customer: yes
+[2025-10-08 20:16:46] [session_1759934420266_ygg8qm] Agent: Thank you for your consent! Please enter your 10-digit mobile number to begin.
+[2025-10-08 20:17:00] [session_1759934420266_ygg8qm] Customer: 9876543210
+[2025-10-08 20:17:00] [session_1759934420266_ygg8qm] Customer: Please check my eligibility.
+[2025-10-08 20:17:00] [session_1759934420266_ygg8qm] Agent: 🎉 Congratulations — you're eligible for a personal loan!
+Pre-approved up to **₹695,564**.
+(FOIR: 70%, EMI capacity: ₹51,500)
+
+What loan amount would you like to apply for?
+[2025-10-08 20:17:00] [session_1759934420266_ygg8qm] Agent: 🎉 Congratulations — you're eligible for a personal loan!
+Pre-approved up to **₹695,564**.
+(FOIR: 70%, EMI capacity: ₹51,500)
+
+What loan amount would you like to apply for?
+[2025-10-08 20:17:06] [session_1759934420266_ygg8qm] Customer: 800000
+[2025-10-08 20:17:06] [session_1759934420266_ygg8qm] Agent: I couldn't find a feasible offer with the current details. Try a lower amount.
+[2025-10-08 20:19:39] [session_1759934420266_ygg8qm] Customer: english
+[2025-10-08 20:19:39] [session_1759934420266_ygg8qm] Agent: Great! I'll communicate in English.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-08 20:19:41] [session_1759934420266_ygg8qm] Customer: yes
+[2025-10-08 20:19:41] [session_1759934420266_ygg8qm] Agent: Thank you for your consent! Please enter your 10-digit mobile number to begin.
+[2025-10-08 20:19:47] [session_1759934420266_ygg8qm] Customer: 9876543210
+[2025-10-08 20:19:47] [session_1759934420266_ygg8qm] Customer: Please check my eligibility.
+[2025-10-08 20:19:47] [session_1759934420266_ygg8qm] Agent: 🎉 Congratulations — you're eligible for a personal loan!
+Pre-approved up to **₹2,778,221**.
+(FOIR: 70%, EMI capacity: ₹51,500)
+
+What loan amount would you like to apply for?
+[2025-10-08 20:19:47] [session_1759934420266_ygg8qm] Agent: 🎉 Congratulations — you're eligible for a personal loan!
+Pre-approved up to **₹2,778,221**.
+(FOIR: 70%, EMI capacity: ₹51,500)
+
+What loan amount would you like to apply for?
+[2025-10-08 20:20:46] [session_1759934420266_ygg8qm] Customer: english
+[2025-10-08 20:20:46] [session_1759934420266_ygg8qm] Agent: Great! I'll communicate in English.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-08 20:20:48] [session_1759934420266_ygg8qm] Customer: yes
+[2025-10-08 20:20:48] [session_1759934420266_ygg8qm] Agent: Thank you for your consent! Please enter your 10-digit mobile number to begin.
+[2025-10-08 20:20:50] [session_1759934420266_ygg8qm] Customer: tenure
+[2025-10-08 20:20:50] [session_1759934420266_ygg8qm] Agent: Invalid mobile number. Must be 10 digits starting with 6-9
+[2025-10-08 20:21:00] [session_1759934420266_ygg8qm] Customer: 9876543210
+[2025-10-08 20:21:00] [session_1759934420266_ygg8qm] Customer: Please check my eligibility.
+[2025-10-08 20:21:00] [session_1759934420266_ygg8qm] Agent: 🎉 Congratulations — you're eligible for a personal loan!
+Pre-approved up to **₹695,564**.
+(FOIR: 70%, EMI capacity: ₹51,500)
+
+What loan amount would you like to apply for?
+[2025-10-08 20:21:00] [session_1759934420266_ygg8qm] Agent: 🎉 Congratulations — you're eligible for a personal loan!
+Pre-approved up to **₹695,564**.
+(FOIR: 70%, EMI capacity: ₹51,500)
+
+What loan amount would you like to apply for?
+[2025-10-08 20:21:10] [session_1759934420266_ygg8qm] Customer: 750000
+[2025-10-08 20:21:10] [session_1759934420266_ygg8qm] Agent: I couldn't find a feasible offer with the current details. Try a lower amount.
+[2025-10-08 20:21:27] [session_1759934420266_ygg8qm] Customer: i think it is undermy 2*paa kimit
+[2025-10-08 20:21:27] [session_1759934420266_ygg8qm] Agent: I couldn't find a feasible offer with the current details. Try a lower amount.
+[2025-10-08 20:21:39] [session_1759934420266_ygg8qm] Customer: 650000
+[2025-10-08 20:21:39] [session_1759934420266_ygg8qm] Agent: I couldn't find a feasible offer with the current details. Try a lower amount.
+[2025-10-08 20:21:48] [session_1759934420266_ygg8qm] Customer: 600000
+[2025-10-08 20:21:48] [session_1759934420266_ygg8qm] Agent: I couldn't find a feasible offer with the current details. Try a lower amount.
+[2025-10-08 20:21:52] [session_1759934420266_ygg8qm] Customer: 300000
+[2025-10-08 20:21:52] [session_1759934420266_ygg8qm] Agent: I couldn't find a feasible offer with the current details. Try a lower amount.
+[2025-10-08 20:22:02] [session_1759934420266_ygg8qm] Customer: english
+[2025-10-08 20:22:02] [session_1759934420266_ygg8qm] Agent: Great! I'll communicate in English.
+
+Welcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?
+[2025-10-08 20:22:04] [session_1759934420266_ygg8qm] Customer: yes
+[2025-10-08 20:22:04] [session_1759934420266_ygg8qm] Agent: Thank you for your consent! Please enter your 10-digit mobile number to begin.
+[2025-10-08 20:22:06] [session_1759934420266_ygg8qm] Customer: 9876543210
+[2025-10-08 20:22:06] [session_1759934420266_ygg8qm] Customer: Please check my eligibility.
+[2025-10-08 20:22:06] [session_1759934420266_ygg8qm] Agent: 🎉 Congratulations — you're eligible for a personal loan!
+Pre-approved up to **₹695,564**.
+(FOIR: 70%, EMI capacity: ₹51,500)
+
+What loan amount would you like to apply for?
+[2025-10-08 20:22:06] [session_1759934420266_ygg8qm] Agent: 🎉 Congratulations — you're eligible for a personal loan!
+Pre-approved up to **₹695,564**.
+(FOIR: 70%, EMI capacity: ₹51,500)
+
+What loan amount would you like to apply for?
+[2025-10-08 20:22:13] [session_1759934420266_ygg8qm] Customer: 500000
+[2025-10-08 20:22:13] [session_1759934420266_ygg8qm] Agent: I couldn't find a feasible offer with the current details. Try a lower amount.

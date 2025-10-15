@@ -1,0 +1,569 @@
+{
+  "session_1759953496065_7xq7ro": {
+    "current_stage": "data_collection",
+    "profile": {
+      "consent_given": false,
+      "language": "English",
+      "existing_emis": 0
+    },
+    "db_record": {
+      "mobile": "9876543210",
+      "full_name": "Rohan Sharma",
+      "dob": "1990-05-15",
+      "age": 35,
+      "employment_status": "Salaried",
+      "employer_name": "Tech Solutions Inc.",
+      "monthly_salary": 95000,
+      "annual_turnover": null,
+      "credit_score": 780,
+      "existing_emis": 15000,
+      "consent_given": true,
+      "language": "English"
+    },
+    "negotiation_ctx": null,
+    "final_selection": null,
+    "last_prompted_field": "dob"
+  },
+  "session_1759951120468_6z9ehs": {
+    "current_stage": "data_collection",
+    "profile": {
+      "consent_given": false,
+      "language": "English",
+      "existing_emis": 0
+    },
+    "db_record": {
+      "mobile": "9876543210",
+      "full_name": "Rohan Sharma",
+      "dob": "1990-05-15",
+      "age": 35,
+      "employment_status": "Salaried",
+      "employer_name": "Tech Solutions Inc.",
+      "monthly_salary": 95000,
+      "annual_turnover": null,
+      "credit_score": 780,
+      "existing_emis": 15000,
+      "consent_given": true,
+      "language": "English"
+    },
+    "negotiation_ctx": null,
+    "final_selection": null,
+    "last_asked_field": "mobile"
+  },
+  "session_1759992200469_ekovhh": {
+    "current_stage": "data_collection",
+    "profile": {
+      "consent_given": false,
+      "language": "English",
+      "existing_emis": 0
+    },
+    "db_record": {
+      "mobile": "9876543210",
+      "full_name": "Rohan Sharma",
+      "dob": "1990-05-15",
+      "age": 35,
+      "employment_status": "Salaried",
+      "employer_name": "Tech Solutions Inc.",
+      "monthly_salary": 95000,
+      "annual_turnover": null,
+      "credit_score": 780,
+      "existing_emis": 15000,
+      "consent_given": true,
+      "language": "English"
+    },
+    "negotiation_ctx": null,
+    "final_selection": null,
+    "last_asked_field": "mobile"
+  },
+  "session_1759992924727_ldnut8": {
+    "current_stage": "data_collection",
+    "profile": {
+      "consent_given": false,
+      "language": "English",
+      "existing_emis": 0
+    },
+    "db_record": {
+      "mobile": "9876543210",
+      "full_name": "Rohan Sharma",
+      "dob": "1990-05-15",
+      "age": 35,
+      "employment_status": "Salaried",
+      "employer_name": "Tech Solutions Inc.",
+      "monthly_salary": 95000,
+      "annual_turnover": null,
+      "credit_score": 780,
+      "existing_emis": 15000,
+      "consent_given": true,
+      "language": "English"
+    }
+  },
+  "session_1759993496335_j5ibn5": {
+    "current_stage": "negotiation",
+    "profile": {
+      "consent_given": true,
+      "language": "English",
+      "existing_emis": 0,
+      "mobile": "9876543210",
+      "full_name": "Rohan Sharma",
+      "dob": "1990-05-15",
+      "age": 35,
+      "employment_status": "Salaried",
+      "monthly_salary": 95000,
+      "credit_score": 750,
+      "paa": 823309,
+      "tenure_months": 12,
+      "loan_amount_requested": 748462
+    },
+    "db_record": {
+      "mobile": "9876543210",
+      "full_name": "Rohan Sharma",
+      "dob": "1990-05-15",
+      "age": 35,
+      "employment_status": "Salaried",
+      "employer_name": "Tech Solutions Inc.",
+      "monthly_salary": 95000,
+      "annual_turnover": null,
+      "credit_score": 780,
+      "existing_emis": 15000,
+      "consent_given": true,
+      "language": "English"
+    }
+  },
+  "session_1760001919064_wheufy": {
+    "current_stage": "negotiation",
+    "profile": {
+      "consent_given": true,
+      "language": "English",
+      "existing_emis": 0,
+      "mobile": "9876543210",
+      "full_name": "Rohan Sharma",
+      "dob": "1990-05-15",
+      "age": 35,
+      "employment_status": "Salaried",
+      "monthly_salary": 95000,
+      "credit_score": 750,
+      "paa": 823309,
+      "tenure_months": 12,
+      "loan_amount_requested": 1000
+    },
+    "db_record": {
+      "mobile": "9876543210",
+      "full_name": "Rohan Sharma",
+      "dob": "1990-05-15",
+      "age": 35,
+      "employment_status": "Salaried",
+      "employer_name": "Tech Solutions Inc.",
+      "monthly_salary": 95000,
+      "annual_turnover": null,
+      "credit_score": 780,
+      "existing_emis": 15000,
+      "consent_given": true,
+      "language": "English"
+    },
+    "history": [
+      {
+        "role": "user",
+        "text": "yes im okay with the option 1"
+      },
+      {
+        "role": "bot",
+        "text": "Great! So, we'll proceed with ₹900000 over 15 months, with an EMI of ₹64911. Does that all sound correct?"
+      },
+      {
+        "role": "user",
+        "text": "yes"
+      },
+      {
+        "role": "bot",
+        "text": "Perfect! We'll move forward with ₹900000 over 15 months at an EMI of ₹64911."
+      },
+      {
+        "role": "user",
+        "text": "okay lock it"
+      },
+      {
+        "role": "bot",
+        "text": "Excellent! We'll lock in ₹900000 with a 15-month tenure and an EMI of ₹64911."
+      },
+      {
+        "role": "user",
+        "text": "can ypu provide a sancation letter"
+      },
+      {
+        "role": "bot",
+        "text": "I am sorry, I am not able to provide a sanction letter. Please contact customer support to get one."
+      },
+      {
+        "role": "user",
+        "text": "okay no worries"
+      },
+      {
+        "role": "bot",
+        "text": "Okay, no worries! Let me know if you have any other questions."
+      }
+    ]
+  },
+  "session_1760002938394_dgauyc": {
+    "current_stage": "sanction",
+    "profile": {
+      "consent_given": true,
+      "language": "English",
+      "existing_emis": 0,
+      "mobile": "9876543210",
+      "full_name": "Rohan Sharma",
+      "dob": "1990-05-15",
+      "age": 35,
+      "employment_status": "Salaried",
+      "monthly_salary": 95000,
+      "credit_score": 750,
+      "paa": 823309,
+      "tenure_months": 12,
+      "loan_amount_requested": 2
+    },
+    "db_record": {
+      "mobile": "9876543210",
+      "full_name": "Rohan Sharma",
+      "dob": "1990-05-15",
+      "age": 35,
+      "employment_status": "Salaried",
+      "employer_name": "Tech Solutions Inc.",
+      "monthly_salary": 95000,
+      "annual_turnover": null,
+      "credit_score": 780,
+      "existing_emis": 15000,
+      "consent_given": true,
+      "language": "English"
+    },
+    "history": [
+      {
+        "role": "user",
+        "text": "12 months"
+      },
+      {
+        "role": "bot",
+        "text": "With a 12-month tenure, your Pre-Approved Amount is ₹823309. Would you like to explore different loan amounts?"
+      },
+      {
+        "role": "user",
+        "text": "10L"
+      },
+      {
+        "role": "bot",
+        "text": "To reach your goal of ₹10,00,000, consider these options:\n\n*   **₹748462** at 12% for 12 months (EMI: ₹66500)\n*   **₹10,00,000** at 12% for 17 months (EMI: ₹64258)\n*   **₹1412685** at 12% for 24 months (EMI: ₹66500)\n\nThe first option keeps your tenure the same and your EMI within your stated capacity. The second option increases the tenure to reach your desired amount. The third option increases the tenure for a higher loan amount, while keeping the EMI the same."
+      },
+      {
+        "role": "user",
+        "text": "can you give me the optin 2"
+      },
+      {
+        "role": "bot",
+        "text": "Okay, option 2: A loan of ₹10,00,000 at 12% interest for 17 months will have an EMI of ₹64258."
+      },
+      {
+        "role": "user",
+        "text": "yes can we lock it"
+      },
+      {
+        "role": "bot",
+        "text": "I can't lock it in just yet, but I can offer a slightly different option with the minimum interest rate of 12%.\nWould you like to proceed with a loan of ₹10,00,000 at 12% interest for 17 months with an EMI of ₹64258?"
+      },
+      {
+        "role": "user",
+        "text": "ACCEPT_OFFER"
+      },
+      {
+        "role": "bot",
+        "text": "✅ Excellent! Preparing your sanction letter..."
+      }
+    ]
+  },
+  "session_1760003815794_ygkpt4": {
+    "current_stage": "sanction",
+    "profile": {
+      "consent_given": true,
+      "language": "English",
+      "existing_emis": 0,
+      "mobile": "9876543210",
+      "full_name": "Rohan Sharma",
+      "dob": "1990-05-15",
+      "age": 35,
+      "employment_status": "Salaried",
+      "monthly_salary": 95000,
+      "credit_score": 750,
+      "paa": 823309,
+      "tenure_months": 12,
+      "loan_amount_requested": 2
+    },
+    "db_record": {
+      "mobile": "9876543210",
+      "full_name": "Rohan Sharma",
+      "dob": "1990-05-15",
+      "age": 35,
+      "employment_status": "Salaried",
+      "employer_name": "Tech Solutions Inc.",
+      "monthly_salary": 95000,
+      "annual_turnover": null,
+      "credit_score": 780,
+      "existing_emis": 15000,
+      "consent_given": true,
+      "language": "English"
+    },
+    "history": [
+      {
+        "role": "user",
+        "text": "Please check my eligibility."
+      },
+      {
+        "role": "bot",
+        "text": "Select a tenure to see your PAA.\nQuick options: **12, 24, 36, 48, 60 months**.\nOr type your own (e.g., \"18 months\")."
+      },
+      {
+        "role": "user",
+        "text": "12 months"
+      },
+      {
+        "role": "bot",
+        "text": "With a 12-month tenure, your Provisional Approved Amount (PAA) is 823309."
+      },
+      {
+        "role": "user",
+        "text": "10L"
+      },
+      {
+        "role": "bot",
+        "text": "To reach your goal of ₹10,00,000, consider these options:\n\n*   **Same tenure (12 mo):** Borrow ₹748462 at 12% for 12 months, with an EMI of ₹66500.\n*   **Reach ₹10,00,000:** Borrow ₹10,00,000 at 12% for 17 months, with an EMI of ₹64258.\n*   **+12 months (24 mo):** Borrow ₹1412685 at 12% for 24 months, with an EMI of ₹66500.\n\nWould you like to choose one of these or explore a custom tenure?"
+      },
+      {
+        "role": "user",
+        "text": "option 2"
+      },
+      {
+        "role": "bot",
+        "text": "Okay, let's proceed with option 2. I will set up a loan for ₹10,00,000 at 12% for 17 months, with an EMI of ₹64258. Does that sound right?"
+      },
+      {
+        "role": "user",
+        "text": "yes"
+      },
+      {
+        "role": "bot",
+        "text": "✅ Excellent! Preparing your sanction letter..."
+      }
+    ],
+    "final_selection": {
+      "amount": 1000000,
+      "rate": 12,
+      "tenure": 17,
+      "emi": 64258.05514011347
+    }
+  },
+  "session_1760004803392_xapz4w": {
+    "current_stage": "consent",
+    "profile": {
+      "consent_given": false,
+      "language": "English",
+      "existing_emis": 0
+    },
+    "db_record": null,
+    "history": [
+      {
+        "role": "user",
+        "text": "english"
+      },
+      {
+        "role": "bot",
+        "text": "Great! I'll communicate in English.\n\nWelcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?"
+      }
+    ],
+    "final_selection": null
+  },
+  "session_1760004825661_to0t1y": {
+    "current_stage": "consent",
+    "profile": {
+      "consent_given": false,
+      "language": "English",
+      "existing_emis": 0
+    },
+    "db_record": null,
+    "history": [
+      {
+        "role": "user",
+        "text": "english"
+      },
+      {
+        "role": "bot",
+        "text": "Great! I'll communicate in English.\n\nWelcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?"
+      }
+    ],
+    "final_selection": null
+  },
+  "session_1760004835697_mc5lzn": {
+    "current_stage": "consent",
+    "profile": {
+      "consent_given": false,
+      "language": "English",
+      "existing_emis": 0
+    },
+    "db_record": null,
+    "history": [
+      {
+        "role": "user",
+        "text": "english"
+      },
+      {
+        "role": "bot",
+        "text": "Great! I'll communicate in English.\n\nWelcome to Tata Capital. To proceed, I need your consent to contact you, check your credit score, and process documents. Do you agree?"
+      }
+    ],
+    "final_selection": null
+  },
+  "session_1760004967250_iczk6e": {
+    "current_stage": "sanction",
+    "profile": {
+      "consent_given": true,
+      "language": "English",
+      "existing_emis": 0,
+      "mobile": "9876543210",
+      "full_name": "Rohan Sharma",
+      "dob": "1990-05-15",
+      "age": 35,
+      "employment_status": "Salaried",
+      "monthly_salary": 95000,
+      "credit_score": 750,
+      "paa": 823309,
+      "tenure_months": 12,
+      "loan_amount_requested": 1000000
+    },
+    "db_record": {
+      "mobile": "9876543210",
+      "full_name": "Rohan Sharma",
+      "dob": "1990-05-15",
+      "age": 35,
+      "employment_status": "Salaried",
+      "employer_name": "Tech Solutions Inc.",
+      "monthly_salary": 95000,
+      "annual_turnover": null,
+      "credit_score": 780,
+      "existing_emis": 15000,
+      "consent_given": true,
+      "language": "English"
+    },
+    "history": [
+      {
+        "role": "user",
+        "text": "Please check my eligibility."
+      },
+      {
+        "role": "bot",
+        "text": "Select a tenure to see your PAA.\nQuick options: **12, 24, 36, 48, 60 months**.\nOr type your own (e.g., \"18 months\")."
+      },
+      {
+        "role": "user",
+        "text": "12 months"
+      },
+      {
+        "role": "bot",
+        "text": "With a 12-month tenure, your Pre-Approved Amount is ₹823309."
+      },
+      {
+        "role": "user",
+        "text": "10L"
+      },
+      {
+        "role": "bot",
+        "text": "To reach ₹10,00,000, you could extend the tenure to 17 months at the same rate, keeping your EMI at ₹64258. Alternatively, with your current 12-month tenure, you're eligible for ₹748462 at an EMI of ₹66500. We can also explore options with a longer tenure, like 24 months for a higher amount of ₹1412685."
+      },
+      {
+        "role": "user",
+        "text": "yes"
+      },
+      {
+        "role": "bot",
+        "text": "Okay! To confirm, are you happy with one of these options: ₹748462 for 12 months, ₹10,00,000 for 17 months, or ₹1412685 for 24 months?"
+      },
+      {
+        "role": "user",
+        "text": "yes"
+      },
+      {
+        "role": "bot",
+        "text": "✅ Excellent! Preparing your sanction letter..."
+      }
+    ],
+    "final_selection": null
+  },
+  "session_1760006420329_ik9aa9": {
+    "current_stage": "negotiation",
+    "profile": {
+      "consent_given": true,
+      "language": "English",
+      "existing_emis": 0,
+      "mobile": "9876543210",
+      "full_name": "Rohan Sharma",
+      "dob": "1990-05-15",
+      "age": 35,
+      "employment_status": "Salaried",
+      "monthly_salary": 95000,
+      "credit_score": 750,
+      "paa": 823309,
+      "tenure_months": 12,
+      "loan_amount_requested": 10000000000000
+    },
+    "db_record": {
+      "mobile": "9876543210",
+      "full_name": "Rohan Sharma",
+      "dob": "1990-05-15",
+      "age": 35,
+      "employment_status": "Salaried",
+      "employer_name": "Tech Solutions Inc.",
+      "monthly_salary": 95000,
+      "annual_turnover": null,
+      "credit_score": 780,
+      "existing_emis": 15000,
+      "consent_given": true,
+      "language": "English"
+    },
+    "history": [
+      {
+        "role": "user",
+        "text": "send a resquest to accept the offr"
+      },
+      {
+        "role": "bot",
+        "text": "To confirm, would you like to proceed with the 12-month tenure for ₹748462 or the 24-month tenure for ₹1412685? Both have a monthly EMI of ₹66500."
+      },
+      {
+        "role": "user",
+        "text": "no"
+      },
+      {
+        "role": "bot",
+        "text": "No problem. To confirm, would you like to proceed with the 12-month tenure for ₹748462 or the 24-month tenure for ₹1412685? Both have a monthly EMI of ₹66500."
+      },
+      {
+        "role": "user",
+        "text": "no"
+      },
+      {
+        "role": "bot",
+        "text": "Okay. To confirm, would you like to proceed with the 12-month tenure for ₹748462 or the 24-month tenure for ₹1412685? Both have a monthly EMI of ₹66500."
+      },
+      {
+        "role": "user",
+        "text": "no"
+      },
+      {
+        "role": "bot",
+        "text": "Understood. To confirm, would you like to proceed with the 12-month tenure for ₹748462 or the 24-month tenure for ₹1412685? Both have a monthly EMI of ₹66500."
+      },
+      {
+        "role": "user",
+        "text": "ionbjzcxnvjCSNBvhudbsvjlhbhufa"
+      },
+      {
+        "role": "bot",
+        "text": "To confirm, would you like to proceed with the 12-month tenure for ₹748462 or the 24-month tenure for ₹1412685? Both have a monthly EMI of ₹66500."
+      }
+    ],
+    "final_selection": null
+  }
+}
